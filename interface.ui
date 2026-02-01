@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1028</width>
+    <height>858</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>80</x>
+     <y>30</y>
+     <width>871</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(102, 138, 255);
+font: 75 36pt &quot;Comic Sans MS&quot;;</string>
+   </property>
+   <property name="text">
+    <string>Developpements limités usuels</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>180</y>
+     <width>441</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(18, 58, 153);
+font: 24pt &quot;HP Simplified&quot;;</string>
+   </property>
+   <property name="text">
+    <string>Veuillez choisir la fonction: </string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>440</y>
+     <width>771</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(18, 58, 153);
+font: 24pt &quot;HP Simplified&quot;;</string>
+   </property>
+   <property name="text">
+    <string>Pour la fonction (x+1)^(a) ,saisir la valeur de a:</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="la">
+   <property name="geometry">
+    <rect>
+     <x>790</x>
+     <y>450</y>
+     <width>201</width>
+     <height>61</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_5">
+   <property name="geometry">
+    <rect>
+     <x>430</x>
+     <y>600</y>
+     <width>571</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(18, 58, 153);
+font: 24pt &quot;HP Simplified&quot;;</string>
+   </property>
+   <property name="text">
+    <string>Le DL calculé en 0 est de la forme: </string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="res">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>690</y>
+     <width>961</width>
+     <height>121</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 14pt &quot;HP Simplified&quot;;
+background-color: rgb(255, 255, 206);
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="b1">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>600</y>
+     <width>381</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 24pt &quot;HP Simplified&quot;;</string>
+   </property>
+   <property name="text">
+    <string>Affricher</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="bln">
+   <property name="geometry">
+    <rect>
+     <x>490</x>
+     <y>180</y>
+     <width>191</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 24pt &quot;HP Simplified&quot;;
+</string>
+   </property>
+   <property name="text">
+    <string>Ln(x+1)</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="bexp">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>250</y>
+     <width>191</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 24pt &quot;HP Simplified&quot;;
+</string>
+   </property>
+   <property name="text">
+    <string>exp(x)</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="bsin">
+   <property name="geometry">
+    <rect>
+     <x>380</x>
+     <y>250</y>
+     <width>191</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 24pt &quot;HP Simplified&quot;;
+</string>
+   </property>
+   <property name="text">
+    <string>sin(x)</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="bcos">
+   <property name="geometry">
+    <rect>
+     <x>690</x>
+     <y>250</y>
+     <width>191</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 24pt &quot;HP Simplified&quot;;
+</string>
+   </property>
+   <property name="text">
+    <string>cos(x)</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="bpuiss">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>350</y>
+     <width>191</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 24pt &quot;HP Simplified&quot;;
+</string>
+   </property>
+   <property name="text">
+    <string>(1+x)^(a)</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="bfract1">
+   <property name="geometry">
+    <rect>
+     <x>370</x>
+     <y>350</y>
+     <width>191</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 24pt &quot;HP Simplified&quot;;
+</string>
+   </property>
+   <property name="text">
+    <string>1/(x+1)</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="bfract2">
+   <property name="geometry">
+    <rect>
+     <x>690</x>
+     <y>350</y>
+     <width>191</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 24pt &quot;HP Simplified&quot;;
+</string>
+   </property>
+   <property name="text">
+    <string>1/(1-x)</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_6">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>510</y>
+     <width>571</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(18, 58, 153);
+font: 24pt &quot;HP Simplified&quot;;</string>
+   </property>
+   <property name="text">
+    <string>Donner l'ordre du DL : </string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="ln">
+   <property name="geometry">
+    <rect>
+     <x>500</x>
+     <y>530</y>
+     <width>201</width>
+     <height>61</height>
+    </rect>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
